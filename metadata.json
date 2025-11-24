@@ -1,0 +1,5 @@
+{
+  "name": "VS Code GenAI Studio",
+  "description": "A robust React application designed to replicate the Google AI Studio experience. It features model selection, parameter tuning, system instructions, and a streaming chat interface, styled to match the VS Code dark theme.",
+  "requestFramePermissions": []
+}
